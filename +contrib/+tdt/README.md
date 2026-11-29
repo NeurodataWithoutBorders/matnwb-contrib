@@ -1,3 +1,3 @@
 # TDT NWB UTILS
 
-`TDTbin2mat.m` is TDT software for reading TDT files into MATLAB. 
+`TDT2NWB.m` reads TDT data with `TDTbin2mat`, which is part of [TDTMatlabSDK](https://github.com/tdtneuro/TDTMatlabSDK). Add TDTMatlabSDK to the MATLAB path before calling `contrib.tdt.TDT2NWB`.
